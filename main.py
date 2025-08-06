@@ -75,7 +75,7 @@ def index():
                     "status": "success",
                     "platform": info.get("extractor_key", "Unknown"),
                     "title": title,
-                    "download_url": f"/p/?id={short_id}",
+                    "download_url": f"https://allsocial.onrender.com/p/?id={short_id}",
                     "powered_by": "t.me/anshapi"
                 })
         except Exception as e:
